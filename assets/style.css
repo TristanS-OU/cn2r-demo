@@ -363,3 +363,6 @@ ul{margin:0;padding:0;list-style:none}
 .review figcaption span,.review figcaption small{font-size:.9rem;color:var(--muted)}
 
 .demo-flag{display:inline-block;margin:0 0 var(--s5);padding:8px 14px;background:#FFF4CC;color:#5C4500;border:1px dashed #B58900;border-radius:var(--r);font-size:.9rem;font-weight:600}
+
+.prose ol{padding-left:1.25em;display:grid;gap:var(--s3);margin-bottom:var(--s4)}
+.prose ol li::marker{font-weight:700;color:var(--red)}
