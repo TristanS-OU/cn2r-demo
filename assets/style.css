@@ -366,3 +366,10 @@ ul{margin:0;padding:0;list-style:none}
 
 .prose ol{padding-left:1.25em;display:grid;gap:var(--s3);margin-bottom:var(--s4)}
 .prose ol li::marker{font-weight:700;color:var(--red)}
+
+/* Avis : défilement automatique en boucle (indépendant du scroll de la page) */
+.reviews-marquee{overflow:hidden;margin-inline:calc(-1*clamp(20px,5vw,48px));padding:var(--s2) 0 var(--s4);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.reviews-track{display:flex;gap:24px;width:max-content;animation:reviews-roll calc(var(--n) * 7s) linear infinite}
+.reviews-track .review{width:min(380px,82vw);flex:none}
+.reviews-marquee:hover .reviews-track,.reviews-marquee:focus-within .reviews-track{animation-play-state:paused}
+@keyframes reviews-roll{to{transform:translateX(calc(-50% - 12px))}}
